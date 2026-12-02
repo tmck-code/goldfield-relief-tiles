@@ -22,8 +22,10 @@ shafts, races, or tailings.
 ## Tile URL
 
 ```
-https://tmck-code.github.io/goldfield-relief-tiles/tiles/hillshade/{z}/{x}/{y}.png
+https://blog.tmck.io/goldfield-relief-tiles/tiles/hillshade/{z}/{x}/{y}.png
 ```
+
+The equivalent `https://tmck-code.github.io/goldfield-relief-tiles/...` URL also works.
 
 ## Attribution and licence
 
